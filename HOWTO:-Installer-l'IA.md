@@ -15,7 +15,7 @@ Git est utilisé pour le versionnement du code source. Les interfaces graphiques
 GrSim est actuellement le simulateur du projet. En windows, une version précompilé [est disponible](https://github.com/roboime/grSim/downloads). En Linux, il est recommandé de le compiler contre votre version distribution. La procédure est documenté.
 # Démarche d'installation
 - Si vous êtes sous Windows, [téléchargez](https://git-scm.com/download/win) et installez Git for Windows.
-- Si vous êtes sous Linux, ouvrez un terminal et installé les paquets avec la commande suivante suivant(TODO RAJOUTER LES PACKETS QUI SONT MANDATOIRE):
+- Si vous êtes sous Linux, ouvrez un terminal et installé les paquets avec la commande suivante suivant(TODO: RAJOUTER LES PACKETS QUI SONT MANDATOIRE):
 ```shell
 sudo apt-get install git 
 ```
@@ -25,27 +25,29 @@ sudo apt-get install git
 ![](https://github.com/RoboCupULaval/GettingStarted/img/pycharm_menu.png)
 - Entrez `https://github.com/RoboCupULaval/StrategyIA` dans le champs _Git Repository URL_. Notez bien le _Parent Directory_ , vos projets Pycharm seront copier dans ce dossier. Sous Linux la location est `/home/USERNAME/PycharmProjects`, sous Windows `C:\Users\USERNAME\Documents\PycharmProjects`.
 - File -> Close Project . Répétez les deux précédentes étapes, mais avec `https://github.com/RoboCupULaval/UI-Debug` comme  _Git Repository URL_. Vous devriez avoir maintenant deux projets Pycharm: StrategyIA et UIDebug.
-- Ouvrez un terminal sous
+- Sous Linux, ouvrez un terminal. Sous Windows, ouvrez Git Bash. Entrez les commandes suivantes:
+```
+cd PycharmProjects/StrategyIA
+pip install -r requirements.txt
+cd ../UI-Debug
+pip install -r requirements.txt
+```
+- Sous Windows, une version précompilé de GrSim [est disponible](https://github.com/roboime/grSim/downloads). 
+- Sous Linux, [suivez la démarche présenté ici pour installer GrSim](https://github.com/RoboCupULaval/grSim/blob/master/INSTALL.md). (TODO: UPDATER LE LIEN LORSQUE STRATEGY-IA DEV UTILISERA LA DERNIẼRE VERSION DE GRSIM)
 
 
 # Organisation des dépôts
 
 Le projet utilise ces dépôts:
 
-* StrategyIA
-* RULEngine
-* UI-Debug
-* grSim
-* Admin
+* StrategyIA: Intelligence artificiel
+* UI-Debug: Interface graphique pour commander l'IA
+* grSim: Simulateur
 
 # Étape pour lancer l'IA une première fois
 
-## Dépendances
-- Installer GrSim
 - Lancer GrSim
-- Cloner le dépôt UI-Debug
 - Lancer main.py dans le dépôt UI-Debug: ceci ouvrira l'interface de débogage graphique
-- Cloner le dépôt StrategyIA
 - Lancer main.py de StrategyIA
 
 ## Vérification
