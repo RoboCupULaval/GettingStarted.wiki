@@ -4,13 +4,13 @@ Le tutoriel va surtout montrer la démarche d'installation pour un utilisateur W
 
 # Dépendances du projet
 
-Le projet est écrit en Python 3.5+. La distribution [Anaconda](https://www.continuum.io/downloads) est suggérée.
+Le projet est écrit en 🐍 Python 3.5+. La distribution [Anaconda](https://www.continuum.io/downloads) est suggérée.
 
 L'environnement de développement utilisé par la majorité des programmeurs de l'équipe est [PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux). 
 
 Git est utilisé pour le versionnement du code source. Les interfaces graphiques font un excellent travail, cependant la documentation réfère aux commandes directement.
 
-GrSim est actuellement le simulateur du projet. En windows, une version précompilé [est disponible](https://github.com/roboime/grSim/downloads). En Linux, il est recommandé de le compiler contre votre version distribution. La procédure est documenté.
+GrSim est actuellement le simulateur du projet. En Windows, une version précompilé [est disponible](https://github.com/roboime/grSim/downloads). En Linux, il est recommandé de le compiler contre votre version distribution. La procédure est documenté.
 # Démarche d'installation
 - Si vous êtes sous Windows, [téléchargez](https://git-scm.com/download/win) et installez Git for Windows.
 - Si vous êtes sous Linux, ouvrez un terminal et installez les paquets avec la commande suivante suivant:
@@ -23,10 +23,18 @@ sudo apt-get install git python-virtualenv
 ![](https://raw.githubusercontent.com/RoboCupULaval/GettingStarted/master/img/pycharm_menu.png)
 - Entrez `https://github.com/RoboCupULaval/StrategyIA` dans le champs _Git Repository URL_. Notez bien le _Parent Directory_ , vos projets Pycharm seront copiés dans ce dossier. Sous Linux la location est `/home/USERNAME/PycharmProjects`, sous Windows `C:\Users\USERNAME\Documents\PycharmProjects`.
 - File -> Close Project . Répétez les deux précédentes étapes, mais avec `https://github.com/RoboCupULaval/UI-Debug` comme  _Git Repository URL_. Vous devriez avoir maintenant deux projets Pycharm: StrategyIA et UIDebug.
-- Sous Linux, il est conseillé de créer un environnement virtuel python. Dans Pycharm allez dans *File->Settings->Project StrategyIA->Project Interpreter*. Ensuite, cliquez sur l'icone d'engrenage->Create VirtualEnv, donnez un nom à votre VirtualEnv et choisissez comme Base interpreter Python 3.5+.
+- Sous Linux, il est conseillé de créer un environnement virtuel python. Dans Pycharm allez dans *File->Settings->Project StrategyIA->Project Interpreter*. Ensuite, cliquez sur l'icone d'engrenage->Create VirtualEnv, donnez un nom à votre VirtualEnv et choisissez comme Base interpreter Python 3.5+. Répétez cette étape pour **StrategyIA ET UI-Debug**.
 ![](https://raw.githubusercontent.com/RoboCupULaval/GettingStarted/master/img/virutal_env.png)
 
-- Sous Linux, ouvrez un terminal. Sous Windows, ouvrez Git Bash. Entrez les commandes suivantes:
+- Sous Linux, ouvrez un terminal. Entrez les commandes suivantes:
+```
+source ~/NOM_DE_VOTRE_ENVIRONNEMENT_VIRTUEL/bin/activate
+cd ~/PycharmProjects/StrategyIA
+pip install -r requirements.txt
+cd ../UI-Debug
+pip install -r requirements.txt
+```
+- Sous Windows, ouvrez Git Bash. Entrez les commandes suivantes:
 ```
 cd PycharmProjects/StrategyIA
 pip install -r requirements.txt
@@ -34,7 +42,8 @@ cd ../UI-Debug
 pip install -r requirements.txt
 ```
 - Sous Windows, une version précompilé de GrSim [est disponible](https://github.com/roboime/grSim/downloads). 
-- Sous Linux, [suivez la démarche présenté ici pour installer GrSim](https://github.com/RoboCupULaval/grSim/blob/master/INSTALL.md). (TODO: UPDATER LE LIEN LORSQUE STRATEGY-IA DEV UTILISERA LA DERNIẼRE VERSION DE GRSIM)
+- Sous Linux, suivez la démarche présenté ici pour installer [GrSim(Legacy)](https://github.com/RoboCupULaval/grSim/blob/master/INSTALL.md) ou [GrSim(Nouveau)](https://github.com/RoboCup-SSL/grSim/blob/master/INSTALL.md).
+- Ouvrez Grsim et changez le port de vision pour 10227.
 
 
 # Organisation des dépôts
