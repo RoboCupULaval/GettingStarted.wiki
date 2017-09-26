@@ -13,16 +13,19 @@ Git est utilisé pour le versionnement du code source. Les interfaces graphiques
 GrSim est actuellement le simulateur du projet. En windows, une version précompilé [est disponible](https://github.com/roboime/grSim/downloads). En Linux, il est recommandé de le compiler contre votre version distribution. La procédure est documenté.
 # Démarche d'installation
 - Si vous êtes sous Windows, [téléchargez](https://git-scm.com/download/win) et installez Git for Windows.
-- Si vous êtes sous Linux, ouvrez un terminal et installez les paquets avec la commande suivante suivant(TODO: RAJOUTER LES PACKETS QUI SONT MANDATOIRE):
+- Si vous êtes sous Linux, ouvrez un terminal et installez les paquets avec la commande suivante suivant:
 ```shell
-sudo apt-get install git 
+sudo apt-get install git python-virtualenv
 ```
 - Il y a deux versions de Pycharm: Community Edition et Professional Edition. Vous pouvez utiliser l'un ou l'autre pour travailler sur l'IA. Si vous êtes étudiant, vous avez accès à la version professionnelle des logiciels de JetBrain. Pour y avoir accès inscrivez-vous [ici](https://www.jetbrains.com/shop/eform/students). 
 - Vous pouvez télécharger [Pycharm ici](https://www.jetbrains.com/pycharm/download/). Procédez à l'installation du logiciel.
 - Ouvrez Pycharm et cliquez sur _Check out from Version Control_ -> GIT
-![](https://github.com/RoboCupULaval/GettingStarted/img/pycharm_menu.png)
+![](https://raw.githubusercontent.com/RoboCupULaval/GettingStarted/master/img/pycharm_menu.png)
 - Entrez `https://github.com/RoboCupULaval/StrategyIA` dans le champs _Git Repository URL_. Notez bien le _Parent Directory_ , vos projets Pycharm seront copiés dans ce dossier. Sous Linux la location est `/home/USERNAME/PycharmProjects`, sous Windows `C:\Users\USERNAME\Documents\PycharmProjects`.
 - File -> Close Project . Répétez les deux précédentes étapes, mais avec `https://github.com/RoboCupULaval/UI-Debug` comme  _Git Repository URL_. Vous devriez avoir maintenant deux projets Pycharm: StrategyIA et UIDebug.
+- Sous Linux, il est conseillé de créer un environnement virtuel python. Dans Pycharm allez dans *File->Settings->Project StrategyIA->Project Interpreter*. Ensuite, cliquez sur l'icone d'engrenage->Create VirtualEnv, donnez un nom à votre VirtualEnv et choisissez comme Base interpreter Python 3.5+.
+![](https://raw.githubusercontent.com/RoboCupULaval/GettingStarted/master/img/virutal_env.png)
+
 - Sous Linux, ouvrez un terminal. Sous Windows, ouvrez Git Bash. Entrez les commandes suivantes:
 ```
 cd PycharmProjects/StrategyIA
