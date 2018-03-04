@@ -45,6 +45,21 @@ pip install -r requirements.txt
 - Sous Linux, suivez la démarche présenté ici pour installer [GrSim(Legacy)](https://github.com/RoboCupULaval/grSim/blob/master/INSTALL.md) ou [GrSim(Nouveau)](https://github.com/RoboCup-SSL/grSim/blob/master/INSTALL.md).
 - Ouvrez Grsim et changez le port de vision pour 10227.
 
+- Pour exécuter l'IA, il faut rajouté des run configurations. Vous devriez avoir besoin de deux runs configurations: un pour la simulation et une pour la vraie vie.
+  - **StrategyIA sim blue**
+    - script: `StrategyIA/main.py`
+    - paramètres: `config/sim.cfg`
+  - **StrategyIA real yellow**
+    - script: `StrategyIA/main.py`
+    - paramètres: `config/real.cfg`
+- Même chose pour UIdebug:
+  - **Uidebug sim blue**
+    - script: `UIdebug/main.py`
+    - paramètres: `../StrategyIA/config/field/sim.cfg blue`
+  - **Uidebug real yellow**
+    - script: `UIdebug/main.py`
+    - paramètres: `../StrategyIA/config/field/ulaval_field.cfg yellow`
+
 
 # Organisation des dépôts
 
