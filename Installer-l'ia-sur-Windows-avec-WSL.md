@@ -5,7 +5,7 @@ Grâce à cela notre ia peut être installé dans un environnement Windows.
 ## Installer un environnement Ubuntu
 Voici les étapes pour installer tous cela:
  - Installer Ubuntu 18.04 for Windows  en suivant [les instructions ici](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
- - Après avoir installer la distribution, initialisé la en appelant Ubuntu1804.exe. Vous pouvez accèder à ubuntu1804.exe en appuyant sur la touche <kbd>Windows</kbd> -> tapez `ubuntu1804.exe`.
+ - Après avoir installer la distribution, initialisé la en appelant Ubuntu1804.exe. Vous pouvez accèder à ubuntu1804.exe en appuyant sur la touche  <kbd>Windows</kbd> -> tapez `ubuntu1804.exe`.
 Lors de l'initialisation vous allez entré votre nom d'utilisateur et mot de passe pour ubuntu.
  - Une fois l'initialisation complété installez les packets de dépendance avec la commande suivante: `sudo apt update && sudo apt upgrade && sudo apt install xfce4-terminal`
  - Ensuite, tapez la commande suivante `echo 'export DISPLAY=:0.0' >> ~/.bashrc
