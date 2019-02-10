@@ -10,16 +10,16 @@ Lors de l'initialisation vous allez entré votre nom d'utilisateur et mot de pas
  - Une fois l'initialisation complété installez les packets de dépendance avec la commande suivante: `sudo apt update && sudo apt upgrade && sudo apt install xfce4-terminal`
  - Ensuite, tapez la commande suivante `echo 'export DISPLAY=:0.0' >> ~/.bashrc
  - Ensuite dans Windows, téléchargez et installez [VcXrv](https://sourceforge.net/projects/vcxsrv/). 
- - Pour pouvoir démarrer VcXrv avec la bonne configuration à chaque redémarrage de Windows, il est préférable de créer un raccourci dans le dossier `C:\Startup`. L'exécutable du raccourci est `"C:\Program Files\VcXsrv\vcxsrv.exe" :0 -ac -terminate -lesspointer -multiwindow -clipboard -wgl -dpi auto`.
- - Exécuté le raccourci que vous venez de créer. Ensuite, il faut créer un fichier `linux-terminal.vbs` dans le dossier ` C:\apps\appLinks\linux-terminal.vbs`. Copier le code suivant dans ce fichier:
+ - Ensuite, il faut créer un fichier `launch_windows_less.js` dans le dossier `C:\robocup`. Copier le code suivant dans ce fichier:
 ```
-args = "-c" & " -l " & """DISPLAY=:0 xfce4-terminal"""
-WScript.CreateObject("Shell.Application").ShellExecute "bash", args, "", "open", 0
+WScript.CreateObject("WScript.Shell").run('bash.exe -l -c "DISPLAY=:0.0 ' +  WScript.Arguments(0) + '"', 0, false);
 ```
- - Ensuite créer un raccourci vers notre ce fichier, ce raccourci va avoir comme "Target" : `C:\Windows\System32\wscript.exe C:\apps\appLinks\linux-terminal.vbs` et comme "Start In" : `%USERPROFILE%`
+ - Ensuite, télécharger [les shortcuts ici](). Il faut extraire tous les raccourcies *sauf* `launch_VcXsrv` dans le dossier `C:\ProgramData\Microsoft\Windows\Start Menu\Programs`. 
+ - Le fichier `launch_VcXsrv` doit être extrait dans le dossier `%USERPROFILE%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`.
+ - Pour pouvoir utiliser une application linux, ne jamais oublier de lancer `launch_VcXsrv` en premier. Normalement, lorsque vous redémarrez il devrait être lancer automatiquement. Pour savoir si VcXsrv est en train de rouler, regarder si un 'X' est visible dans la barre en bas à droite.  
 
 ## Install l'IA
-Si les précédentes étapes ont marché, vous devriez être capable d'ouvrir un terminal linux en appelant `linux-terminal`.  Maintenant, vous pouvez installer l'IA.
- - Ouvrez un terminal linux et installer Pycharm dans linux avec `sudo snap install pycharm-professional --classic`.
- - [TODO] Expliquez comment créer un raccourci qui lance pycharm à partir de Windows
+Si les précédentes étapes ont marché, vous devriez être capable d'ouvrir un terminal linux en appelant `launch_terminal`.  Maintenant, vous pouvez installer l'IA.
+ - Ouvrez un terminal linux et installer Pycharm dans linux avec `cd ~ && wget -c https://download.jetbrains.com/python/pycharm-professional-2018.3.4.tar.gz && tar xvzf pycharm-professional-20*.tar.gz && mv pycharm-20* pycharm-professional`.
+ - Vous pouvez maintenant lancer Pycharm avec le raccourcie `launch_pycharm_linux`.
  - Suivre [les instructions pour installer l'IA ici et sur comment configurer PyCharm](https://github.com/RoboCupULaval/StrategyAI).
