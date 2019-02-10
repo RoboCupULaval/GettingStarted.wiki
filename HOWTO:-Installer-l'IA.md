@@ -10,7 +10,20 @@ L'environnement de développement utilisé par la majorité des programmeurs de 
 
 Git est utilisé pour le versionnement du code source. Les interfaces graphiques font un excellent travail, cependant la documentation réfère aux commandes directement.
 
-GrSim est actuellement le simulateur du projet. En Windows, une version précompilé [est disponible](https://github.com/roboime/grSim/downloads). En Linux, il est recommandé de le compiler contre votre version distribution. La procédure est documenté.
+GrSim est actuellement le simulateur du projet. 
+
+# Si vous êtes sous Windows [aller ici](https://github.com/RoboCupULaval/GettingStarted/wiki/Installer-l'ia-sur-Windows-avec-WSL)
+# Les étapes suivante du tutoriel sont obsolète, suiver [la nouvelle version ici](https://github.com/RoboCupULaval/StrategyAI)
+
+
+
+
+
+
+
+
+
+
 # Démarche d'installation
 - Si vous êtes sous Windows, [téléchargez](https://git-scm.com/download/win) et installez Git for Windows.
 - Si vous êtes sous Linux, ouvrez un terminal et installez les paquets avec la commande suivante suivant:
