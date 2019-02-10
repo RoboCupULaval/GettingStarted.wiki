@@ -25,3 +25,8 @@ Si les précédentes étapes ont marché, vous devriez être capable d'ouvrir un
  - Il y a deux versions de Pycharm: Community Edition et Professional Edition. Vous pouvez utiliser l'un ou l'autre pour travailler sur l'IA. Si vous êtes étudiant, vous avez accès à la version professionnelle des logiciels de JetBrain. Pour y avoir accès inscrivez-vous [ici](https://www.jetbrains.com/shop/eform/students).
  - Vous pouvez maintenant lancer Pycharm avec le raccourcie `launch_pycharm_linux`.
  - Suivre [les instructions pour installer l'IA ici et sur comment configurer PyCharm](https://github.com/RoboCupULaval/StrategyAI).
+
+## Explication sur les raccourcies:
+ - `launch_terminal` -> lance un terminal linux
+ - `launch_grsim` `launch_grsim_headless` -> lance le simulateur GrSim, `launch_grsim_headless` ne lance pas d'interface graphique, il est donc beaucoup plus rapide que `launch_grsim`
+ - `launch_pycharm_linux` -> lance pycharm sous linux
