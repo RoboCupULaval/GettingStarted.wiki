@@ -14,7 +14,7 @@ Lors de l'initialisation vous allez entré votre nom d'utilisateur et mot de pas
 ```
 WScript.CreateObject("WScript.Shell").run('bash.exe -l -c "DISPLAY=:0.0 ' +  WScript.Arguments(0) + '"', 0, false);
 ```
- - Ensuite, télécharger [les shortcuts ici](). Il faut extraire tous les raccourcies *sauf* `launch_VcXsrv` dans le dossier `C:\ProgramData\Microsoft\Windows\Start Menu\Programs`. 
+ - Ensuite, télécharger [les shortcuts ici](https://github.com/RoboCupULaval/GettingStarted/raw/master/scripts.zip). Il faut extraire tous les raccourcies *sauf* `launch_VcXsrv` dans le dossier `C:\ProgramData\Microsoft\Windows\Start Menu\Programs`. 
  - Le fichier `launch_VcXsrv` doit être extrait dans le dossier `%USERPROFILE%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`.
  - Pour pouvoir utiliser une application linux, ne jamais oublier de lancer `launch_VcXsrv` en premier. Normalement, lorsque vous redémarrez il devrait être lancer automatiquement. Pour savoir si VcXsrv est en train de rouler, regarder si un 'X' est visible dans la barre en bas à droite.  
 
